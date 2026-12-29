@@ -1,0 +1,6 @@
+mutiny-release 1
+channel=main
+version=0.5.0
+commit=394e592379bf3b8912f7ac7a76c8bdd239dbabd0
+linux_update=mutiny-os-update-linux-x64-0.5.0.tar.gz
+linux_update_sha256=b1715c67f6c28966dd87bad2b97037fac5e83dd28288745bf407486b28d1b780
