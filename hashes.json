@@ -1,49 +1,49 @@
 {
   "format": 1,
   "channel": "main",
-  "released": "2026-12-29T13:30:00Z",
+  "released": "2026-12-29T17:00:00Z",
   "platforms": {
     "windows-x64": {
-      "version": "0.5.0",
-      "file": "mutiny-main-windows-x64-0.5.0-update.zip",
-      "sha256": "cf2724fc86cf2e0feb51d7aa208068e66bcf41519fec9b2f33c4d2d62e57b248",
-      "bytes": 12312537,
+      "version": "0.5.1",
+      "file": "mutiny-main-windows-x64-0.5.1-update.zip",
+      "sha256": "0e75366b1c68b8ba112ce4b86f8a862a6f87a28b9e67dbe828b38ef9b04a23e8",
+      "bytes": 12311813,
       "notes": "https://mutinycoin.io/",
       "urls": [
-        "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/releases/v0.5.0/mutiny-main-windows-x64-0.5.0-update.zip",
-        "https://mutinycoin.io/updates/0.5.0/mutiny-main-windows-x64-0.5.0-update.zip"
+        "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/releases/v0.5.1/mutiny-main-windows-x64-0.5.1-update.zip",
+        "https://update.mutinycoin.io/0.5.1/mutiny-main-windows-x64-0.5.1-update.zip"
       ],
       "download": {
-        "file": "mutiny-main-windows-x64-0.5.0.zip",
-        "sha256": "ab41919c59165bc088524237007613c679aa9ceba8d83aca68ce119206b2a9f4",
-        "bytes": 12317216
+        "file": "mutiny-main-windows-x64-0.5.1.zip",
+        "sha256": "9ed1ce8d53828691d1df585a6dceb497807c09c42cb193adf9a39e500e8b11b4",
+        "bytes": 12316492
       }
     },
     "macos-arm64": {
-      "version": "0.5.0",
-      "file": "mutiny-main-macos-arm64-0.5.0-update.tar.gz",
-      "sha256": "77be33fd55eab1f4775363e80c00d3354bb0e53145d741ae0257677922357d2f",
-      "bytes": 12736929,
+      "version": "0.5.1",
+      "file": "mutiny-main-macos-arm64-0.5.1-update.tar.gz",
+      "sha256": "629902e7d93a32ae5e47184608a5aeebb54788ecd50112249478fe2826f218dd",
+      "bytes": 12737747,
       "notes": "https://mutinycoin.io/",
       "urls": [
-        "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/releases/v0.5.0/mutiny-main-macos-arm64-0.5.0-update.tar.gz",
-        "https://mutinycoin.io/updates/0.5.0/mutiny-main-macos-arm64-0.5.0-update.tar.gz"
+        "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/releases/v0.5.1/mutiny-main-macos-arm64-0.5.1-update.tar.gz",
+        "https://update.mutinycoin.io/0.5.1/mutiny-main-macos-arm64-0.5.1-update.tar.gz"
       ]
     },
     "linux-x64-os": {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "file": "mutiny-release.txt",
-      "sha256": "999adfad488ade69d06fa6e7e520b8dfd0f608921d92073fb69d73493603632a",
+      "sha256": "ee2b6d91182ff4cf716368fc4d275ebea7c441f8b3dcc21eb090d8c210db1391",
       "bytes": 230,
       "notes": "https://mutinycoin.io/",
       "urls": [
         "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/os/main/mutiny-release.txt",
-        "https://mutinycoin.io/updates/main/mutiny-release.txt"
+        "https://update.mutinycoin.io/main/mutiny-release.txt"
       ],
       "archive": {
-        "file": "mutiny-os-update-linux-x64-0.5.0.tar.gz",
-        "sha256": "b1715c67f6c28966dd87bad2b97037fac5e83dd28288745bf407486b28d1b780",
-        "bytes": 15389531
+        "file": "mutiny-os-update-linux-x64-0.5.1.tar.gz",
+        "sha256": "acd88adc7b2a02cd861a801693a20442112f60534eeb4b5113eeedad2ab16bbb",
+        "bytes": 15386569
       }
     },
     "android-arm64": {
@@ -55,7 +55,7 @@
       "notes": "https://mutinycoin.io/",
       "urls": [
         "https://raw.githubusercontent.com/mutinycoin/mutiny-update-hashes/main/releases/android-v0.3.10/mutiny-wallet-0.3.10.apk",
-        "https://mutinycoin.io/updates/android/0.3.10/mutiny-wallet-0.3.10.apk"
+        "https://update.mutinycoin.io/android/0.3.10/mutiny-wallet-0.3.10.apk"
       ]
     }
   }
