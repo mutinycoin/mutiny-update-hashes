@@ -39,6 +39,7 @@
     },
     "android-arm64": {
       "version": "0.3.8",
+      "version_code": 14,
       "file": "mutiny-wallet-0.3.8.apk",
       "sha256": "9a76c83e8061f91beb835fcf0ebb7951571a01b9814319d0a56d0507be9c4249",
       "bytes": 14417989,
